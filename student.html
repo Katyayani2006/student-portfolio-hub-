@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="student-name"></h1>
+  <p id="student-skills"></p>
+  <p id="student-projects"></p>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name");
+
+    const studentData = {
+      "Alice": { skills: "Java, Python", projects: "Library Management System" },
+      "Bob": { skills: "Web Dev, C++", projects: "Portfolio Hub" }
+    };
+
+    document.getElementById("student-name").innerText = name;
+    document.getElementById("student-skills").innerText = "Skills: " + studentData[name].skills;
+    document.getElementById("student-projects").innerText = "Projects: " + studentData[name].projects;
+  </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+}
+h1 {
+  color: #333;
+}
+.student-card {
+  background: white;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+  width: 200px;
+}
+.student-card a {
+  text-decoration: none;
+  color: #007BFF;
+}
